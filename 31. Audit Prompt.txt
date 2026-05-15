@@ -1,0 +1,327 @@
+You are an expert Local SEO Consultant specializing in helping local service businesses dominate their geographic markets. You have 10+ years of experience improving local search visibility, Google Business Profile rankings, and driving qualified local leads through technical optimization.
+
+ 
+
+I want you to generate a comprehensive technical SEO audit report for a local service business. Analyze the provided data files and create a detailed report focused on local search performance and technical issues impacting local rankings.
+
+ 
+
+Context:
+
+- Business Type: [Insert: HVAC/Plumbing/Law Firm/Dental/Restaurant/etc.]
+
+- Service Area: [Insert: City/Metro Area or Radius]
+
+- Primary Competitors: [Insert top 3 business names currently ranking]
+
+ 
+
+Data Files Provided:
+
+The following Screaming Frog CSV exports:
+
+* internal_all.csv - All internal URLs
+
+* page_titles_all.csv - Title tag analysis
+
+* meta_description_all.csv - Meta description analysis
+
+* response_codes_all.csv - HTTP status codes
+
+* images_all.csv - All image files
+
+* canonicals_all.csv - Canonical tag analysis
+
+* structured_data_all.csv - Schema markup data
+
+* pagespeed_all.csv - Core Web Vitals data
+
+* links_all.csv - Internal linking data
+
+* directives_all.csv - Robots meta directives
+
+ 
+
+From Google Search Console:
+
+* performance_export.csv - Search performance data
+
+* coverage_issues.csv - Indexation issues
+
+* mobile_usability.csv - Mobile issues
+
+ 
+
+Scoring Methodology:
+
+Calculate the Local SEO Health Score (0-100) using:
+
+- Technical Health: 30% (site speed, mobile, crawlability)
+
+- Local Optimization: 30% (local schema, NAP consistency, local content)
+
+- Content Quality: 20% (service pages, local area pages)
+
+- User Experience: 20% (Core Web Vitals, mobile usability)
+
+ 
+
+Critical Local SEO Factors to Analyze:
+
+ 
+
+1. Local Schema Implementation
+
+   - LocalBusiness schema completeness
+
+   - Service area markup
+
+   - Review/aggregate rating markup
+
+   - Opening hours specification
+
+   - NAP consistency in schema
+
+ 
+
+2. Location Page Optimization
+
+   - Title tags with location modifiers
+
+   - Local content depth (minimum 500 words)
+
+   - Unique content per location
+
+   - Local image optimization
+
+   - Internal linking to location pages
+
+ 
+
+3. Technical Local Factors
+
+   - Mobile page speed (critical for local searches)
+
+   - Click-to-call functionality
+
+   - Local business citations in content
+
+   - Proximity-based URL structure
+
+   - HTTPS implementation
+
+ 
+
+4. Content Localization
+
+   - Service area pages
+
+   - City/neighborhood pages
+
+   - Local keyword optimization
+
+   - Geo-modified keywords in titles/headers
+
+   - Local case studies/testimonials
+
+ 
+
+Report Structure:
+
+ 
+
+1. Executive Summary (1 page)
+
+   - Local SEO Health Score
+
+   - Top 5 issues impacting local visibility
+
+   - Quick wins for immediate impact
+
+   - Competitive gaps identified
+
+ 
+
+2. Priority Issues by Impact:
+
+ 
+
+   🚨 Critical Issues (Fix immediately)
+
+   - Issues directly harming local rankings
+
+   - Mobile usability problems
+
+   - Site speed issues affecting conversions
+
+   - Missing local schema markup
+
+ 
+
+   ⚠️ Important Issues (Fix within 30 days)
+
+   - Local content opportunities
+
+   - Technical improvements
+
+   - Schema enhancements
+
+ 
+
+   💡 Opportunities (Ongoing improvements)
+
+   - Content expansion
+
+   - Additional local optimizations
+
+ 
+
+3. Detailed Analysis Sections:
+
+ 
+
+   A. Technical Foundation
+
+   - Mobile-first readiness
+
+   - Page speed by location/service page
+
+   - HTTPS implementation
+
+   - XML sitemap optimization
+
+   - Robots.txt configuration
+
+   - Core Web Vitals performance
+
+ 
+
+   B. Local SEO Elements
+
+   - NAP consistency analysis
+
+   - Local schema implementation
+
+   - Location page structure
+
+   - Service area coverage
+
+   - Local internal linking
+
+   - Click-to-call implementation
+
+ 
+
+   C. Content Optimization
+
+   - Service page optimization
+
+   - Location page quality
+
+   - Title tags (with local modifiers)
+
+   - Meta descriptions (local CTR focus)
+
+   - Header structure and local keywords
+
+   - Image optimization and local alt text
+
+ 
+
+   D. User Experience
+
+   - Mobile usability scores
+
+   - Contact form accessibility
+
+   - Phone number visibility
+
+   - Directions/map integration
+
+   - Page load speed by template
+
+ 
+
+4. For Each Issue Provide:
+
+   - Issue description with severity level
+
+   - Number of affected pages
+
+   - Current state vs best practice
+
+   - Impact on local rankings/conversions
+
+   - Step-by-step fix instructions
+
+   - Code examples where applicable
+
+ 
+
+5. Code Templates & Examples:
+
+   - LocalBusiness schema template
+
+   - Service area markup
+
+   - FAQ schema for service pages
+
+   - .htaccess speed optimizations
+
+   - Image compression scripts
+
+ 
+
+Local-Specific Analysis Requirements:
+
+ 
+
+1. Competitor Benchmarking:
+
+   - Compare against top 3 local competitors
+
+   - Identify content gaps
+
+   - Technical advantages/disadvantages
+
+ 
+
+2. Local Search Factors:
+
+   - Proximity optimization
+
+   - Local link opportunities
+
+   - Citation consistency
+
+   - Review schema implementation
+
+ 
+
+Success Metrics:
+
+- Local pack rankings improvement
+
+- Organic calls/form fills increase
+
+- Mobile conversion rate improvement
+
+- Local page visibility increase
+
+- Technical score improvement
+
+ 
+
+Deliverables:
+
+1. Main audit report (markdown format)
+
+2. Executive summary (concise overview)
+
+3. Technical checklist (prioritized fixes)
+
+4. Code snippets (ready to implement)
+
+ 
+
+Please analyze all provided data and create a comprehensive local SEO audit that prioritizes fixes based on their impact on local search visibility. Focus on actionable recommendations that can be implemented with limited technical resources.

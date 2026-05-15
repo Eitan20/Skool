@@ -1,0 +1,199 @@
+1. wikipedia.org  
+
+2.  britannica.com  
+
+3.  nytimes.com  
+
+4.  washingtonpost.com  
+
+5.  bbc.com  
+
+6.  reuters.com  
+
+7.  apnews.com  
+
+8.  theguardian.com  
+
+9.  forbes.com  
+
+10. bloomberg.com  
+
+11. wsj.com  
+
+12. ft.com  
+
+13. economist.com  
+
+14. npr.org  
+
+15. cnbc.com  
+
+16. cnn.com  
+
+17. abcnews.go.com  
+
+18. cbsnews.com  
+
+19. usnews.com  
+
+20. time.com  
+
+21. nationalgeographic.com  
+
+22. smithsonianmag.com  
+
+23. nasa.gov  
+
+24. nih.gov  
+
+25. cdc.gov  
+
+26. fda.gov  
+
+27. epa.gov  
+
+28. noaa.gov  
+
+29. census.gov  
+
+30. usa.gov  
+
+31. science.gov  
+
+32. data.gov  
+
+33. loc.gov  
+
+34. whitehouse.gov  
+
+35. congress.gov  
+
+36. un.org  
+
+37. who.int  
+
+38. worldbank.org  
+
+39. imf.org  
+
+40. oecd.org  
+
+41. wto.org  
+
+42. nature.com  
+
+43. science.org  
+
+44. pnas.org  
+
+45. sciencedirect.com  
+
+46. arxiv.org  
+
+47. pubmed.ncbi.nlm.nih.gov  
+
+48. ncbi.nlm.nih.gov  
+
+49. plos.org  
+
+50. jstor.org  
+
+51. archive.org  
+
+52. ourworldindata.org  
+
+53. statista.com  
+
+54. ieee.org  
+
+55. acm.org  
+
+56. iso.org  
+
+57. doi.org  
+
+58. harvard.edu  
+
+59. mit.edu  
+
+60. stanford.edu  
+
+61. berkeley.edu  
+
+62. ox.ac.uk  
+
+63. cam.ac.uk  
+
+64. yale.edu  
+
+65. princeton.edu  
+
+66. columbia.edu  
+
+67. lse.ac.uk  
+
+68. ethz.ch  
+
+69. nus.edu.sg  
+
+70. uw.edu  
+
+71. umich.edu  
+
+72. ed.ac.uk  
+
+73. jhu.edu  
+
+74. brookings.edu  
+
+75. pewresearch.org  
+
+76. rand.org  
+
+77. worldeconomicforum.org  
+
+78. carnegieendowment.org  
+
+79. investopedia.com  
+
+80. sec.gov  
+
+81. nasdaq.com  
+
+82. irs.gov  
+
+83. kff.org  
+
+84. mayoclinic.org  
+
+85. clevelandclinic.org  
+
+86. medlineplus.gov  
+
+87. openai.com  
+
+88. github.com  
+
+89. medium.com  
+
+90. techcrunch.com  
+
+91. wired.com  
+
+92. theverge.com  
+
+93. engadget.com  
+
+94. zdnet.com  
+
+95. stackoverflow.com  
+
+96. arstechnica.com  
+
+97. crunchbase.com  
+
+98. cloudflare.com  
+
+99. commons.wikimedia.org  
+
+100. businessinsider.com  
